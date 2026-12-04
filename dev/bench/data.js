@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796403760955,
+  "lastUpdate": 1796403771098,
   "repoUrl": "https://github.com/lukeb12/dune",
   "entries": {
     "Melange Benchmark": [
@@ -415916,6 +415916,35 @@ window.BENCHMARK_DATA = {
           {
             "name": "synthetic build time (cold, Linux)",
             "value": 89.72991778441333,
+            "unit": "seconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "me@rgrinberg.com",
+            "name": "Rudi Grinberg",
+            "username": "rgrinberg"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d3cab925a084d29219a8762073b2a1022ce3c52f",
+          "message": "test(tui): cover headless widgets and expose stale scrolling (#17443)\n\nAdd headless tests using the real Nottui renderer to cover scrollbar\nvisibility, mouse and wheel input, resizing, help dismissal, and button\ndispatch. The scroll tests capture the current bug: input is handled,\nbut the rendered content stays in place. The fix is separate.\n\nSigned-off-by: Rudi Grinberg <me@rgrinberg.com>",
+          "timestamp": "2026-12-05T00:35:44+08:00",
+          "tree_id": "69edb6337f21dce93c0cc6ca8204f55c32cd4a7a",
+          "url": "https://github.com/lukeb12/dune/commit/d3cab925a084d29219a8762073b2a1022ce3c52f"
+        },
+        "date": 1796403769933,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "synthetic build time (warm, Linux)",
+            "value": 0.5694189790066666,
             "unit": "seconds"
           }
         ]
